@@ -1,0 +1,19 @@
+/**
+ * WhatsAppLoadingIndicator (aligned with Android CircularProgressIndicator, GREEN450).
+ */
+
+.whatsapp-loading-indicator {
+  width: var(--indicator-size, 40px);
+  height: var(--indicator-size, 40px);
+  border: 3px solid transparent;
+  border-top-color: var(--indicator-color, #25d366);
+  border-radius: 50%;
+  animation: whatsapp-spinner 0.8s linear infinite;
+  flex-shrink: 0;
+}
+
+@keyframes whatsapp-spinner {
+  to {
+    transform: rotate(360deg);
+  }
+}

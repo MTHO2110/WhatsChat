@@ -1,0 +1,92 @@
+/**
+ * WhatsApp Theme CSS Variables
+ * Similar to WhatsAppChatTheme in Android
+ * Typography from core/designsystem Typography.kt (Material 3 scale)
+ */
+
+:root {
+  /* Typography (Material 3 scale, rem) */
+  --whatsapp-typo-display-large: 3.5625rem;
+  --whatsapp-typo-display-medium: 2.8125rem;
+  --whatsapp-typo-display-small: 2.25rem;
+  --whatsapp-typo-headline-large: 2rem;
+  --whatsapp-typo-headline-medium: 1.75rem;
+  --whatsapp-typo-headline-small: 1.0625rem;
+  --whatsapp-typo-title-large: 1.25rem;
+  --whatsapp-typo-title-medium: 1rem;
+  --whatsapp-typo-title-small: 0.875rem;
+  --whatsapp-typo-body-large: 1rem;
+  --whatsapp-typo-body-medium: 0.875rem;
+  --whatsapp-typo-body-small: 0.75rem;
+  --whatsapp-typo-label-large: 0.875rem;
+  --whatsapp-typo-label-medium: 0.75rem;
+  --whatsapp-typo-label-small: 0.625rem;
+
+  /* Light theme (default) */
+  --whatsapp-primary: #25d366;
+  --whatsapp-own-message-bg: #d9fdd3;
+  --whatsapp-app-bg: #f0f2f5;
+  --whatsapp-surface: #ffffff;
+  --whatsapp-text-primary: #111b21;
+  --whatsapp-text-secondary: #667781;
+  --whatsapp-border: #e9edef;
+  --whatsapp-divider: #e9edef;
+  --whatsapp-green: #25d366;
+  --whatsapp-green-dark: #20ba5a;
+  --whatsapp-green-light: #d9fdd3;
+  --whatsapp-green-dark-mode: #128c7e;
+}
+
+.dark-theme {
+  /* Dark theme */
+  --whatsapp-primary: #25d366;
+  --whatsapp-own-message-bg: #005c4b;
+  --whatsapp-app-bg: #0b141a;
+  --whatsapp-surface: #202c33;
+  --whatsapp-text-primary: #e9edef;
+  --whatsapp-text-secondary: #8696a0;
+  --whatsapp-border: #313d45;
+  --whatsapp-divider: #313d45;
+  --whatsapp-green: #25d366;
+  --whatsapp-green-dark: #20ba5a;
+  --whatsapp-green-light: #d9fdd3;
+  --whatsapp-green-dark-mode: #128c7e;
+}
+
+/* Utility classes for theme colors */
+.bg-whatsapp-primary {
+  background-color: var(--whatsapp-primary);
+}
+
+.bg-whatsapp-app {
+  background-color: var(--whatsapp-app-bg);
+}
+
+.bg-whatsapp-surface {
+  background-color: var(--whatsapp-surface);
+}
+
+.bg-whatsapp-own-message {
+  background-color: var(--whatsapp-own-message-bg);
+}
+
+.text-whatsapp-primary {
+  color: var(--whatsapp-text-primary);
+}
+
+.text-whatsapp-secondary {
+  color: var(--whatsapp-text-secondary);
+}
+
+.border-whatsapp {
+  border-color: var(--whatsapp-border);
+}
+
+.divider-whatsapp {
+  border-color: var(--whatsapp-divider);
+}
+
+/* Smooth theme transitions */
+* {
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}

@@ -1,0 +1,38 @@
+.theme-toggle {
+  display: flex;
+  gap: 4px;
+  padding: 4px;
+  background: var(--whatsapp-surface, #ffffff);
+  border: 1px solid var(--whatsapp-border, #e9edef);
+  border-radius: 8px;
+}
+
+.theme-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  background: transparent;
+  border: none;
+  border-radius: 6px;
+  color: var(--whatsapp-text-secondary, #667781);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.theme-button:hover {
+  background: var(--whatsapp-app-bg, #f0f2f5);
+  color: var(--whatsapp-text-primary, #111b21);
+}
+
+.theme-button.active {
+  background: var(--whatsapp-primary, #25d366);
+  color: white;
+}
+
+.theme-button svg {
+  width: 16px;
+  height: 16px;
+}

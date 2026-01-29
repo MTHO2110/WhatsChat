@@ -1,0 +1,28 @@
+{
+  "name": "whatschat",
+  "version": "1.0.0",
+  "description": "A modern chat app with WhatsApp-like messaging and Snapchat-like disappearing messages",
+  "main": "server/index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm start",
+    "install-all": "npm install && cd server && npm install && cd ../client && npm install --legacy-peer-deps",
+    "fix-client-deps": "cd client && npm install ajv@^8.12.0 --legacy-peer-deps && npm install --legacy-peer-deps"
+  },
+  "keywords": [
+    "chat",
+    "messaging",
+    "realtime",
+    "whatsapp",
+    "snapchat"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "dependencies": {
+    "ajv": "^8.17.1"
+  }
+}

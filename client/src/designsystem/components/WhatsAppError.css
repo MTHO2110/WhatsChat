@@ -1,0 +1,20 @@
+/**
+ * WhatsAppError component (aligned with Android WhatsAppError).
+ * MaterialTheme.colorScheme.tertiary, typography.bodyLarge, fillMaxSize.
+ */
+
+.whatsapp-error {
+  font-size: 1rem;
+  line-height: 1.5;
+  padding: 1rem;
+  box-sizing: border-box;
+}
+
+.whatsapp-error-fill {
+  width: 100%;
+  min-height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}

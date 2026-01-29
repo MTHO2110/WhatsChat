@@ -1,0 +1,19 @@
+/**
+ * Background component (aligned with Android Surface + fillMaxSize).
+ * Uses theme app background; supports full viewport or fill parent.
+ */
+
+.whatsapp-background {
+  width: 100%;
+  min-height: 100%;
+  box-sizing: border-box;
+}
+
+.whatsapp-background.fill-viewport {
+  min-height: 100vh;
+}
+
+.whatsapp-background.fill-size {
+  position: absolute;
+  inset: 0;
+}

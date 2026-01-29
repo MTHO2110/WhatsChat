@@ -1,0 +1,121 @@
+.video-call-button {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  margin: 10px;
+  transition: transform 0.2s ease;
+}
+
+.video-call-button:hover {
+  transform: translateY(-2px);
+}
+
+.video-call-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.95);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000;
+}
+
+.video-call-container {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.video-call-videos {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.remote-video {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.local-video {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  width: 200px;
+  height: 150px;
+  border-radius: 12px;
+  border: 2px solid white;
+  object-fit: cover;
+  z-index: 10;
+}
+
+.call-info {
+  color: white;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.call-info h2 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.call-actions {
+  display: flex;
+  gap: 20px;
+}
+
+.accept-call-button,
+.reject-call-button,
+.end-call-button {
+  padding: 15px 30px;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 16px;
+  transition: transform 0.2s ease;
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.accept-call-button {
+  background: #4caf50;
+  color: white;
+}
+
+.reject-call-button,
+.end-call-button {
+  background: #f44336;
+  color: white;
+}
+
+.accept-call-button:hover,
+.reject-call-button:hover,
+.end-call-button:hover {
+  transform: scale(1.1);
+}
+
+.call-controls {
+  position: absolute;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+}

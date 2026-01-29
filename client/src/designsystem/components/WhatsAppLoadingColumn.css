@@ -1,0 +1,39 @@
+/**
+ * WhatsAppLoadingColumn (aligned with Android LazyColumn + WhatsAppShimmer).
+ * Shimmer: height 75dp, padding 6dp 12dp, RoundedCornerShape(8dp), durationMillis 350.
+ */
+
+.whatsapp-loading-column {
+  width: 100%;
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.whatsapp-loading-column__shimmer {
+  height: 75px;
+  margin: 6px 12px;
+  border-radius: 8px;
+  background: linear-gradient(
+    105deg,
+    var(--shimmer-base) 0%,
+    var(--shimmer-base) 35%,
+    var(--shimmer-highlight) 50%,
+    var(--shimmer-base) 65%,
+    var(--shimmer-base) 100%
+  );
+  background-size: 200% 100%;
+  animation: whatsapp-shimmer 1.2s ease-in-out infinite;
+}
+
+@keyframes whatsapp-shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}

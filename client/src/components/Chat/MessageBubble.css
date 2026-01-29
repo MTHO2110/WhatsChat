@@ -1,0 +1,110 @@
+.message-bubble {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 8px;
+  animation: slideIn 0.3s ease;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.message-bubble.own {
+  align-items: flex-end;
+}
+
+.message-bubble.other {
+  align-items: flex-start;
+}
+
+.message-sender {
+  font-size: var(--whatsapp-typo-label-medium, 0.75rem);
+  color: var(--whatsapp-text-secondary, #667781);
+  margin-bottom: 4px;
+  padding-left: 4px;
+  font-weight: 500;
+}
+
+.bubble-content {
+  max-width: 70%;
+  padding: 10px 14px;
+  border-radius: 18px;
+  word-wrap: break-word;
+  position: relative;
+}
+
+.own-bubble {
+  background: var(--whatsapp-own-message-bg, #d9fdd3);
+  color: var(--whatsapp-text-primary, #111b21);
+  border-bottom-right-radius: 4px;
+}
+
+.dark-theme .own-bubble {
+  background: var(--whatsapp-own-message-bg, #005c4b);
+  color: var(--whatsapp-text-primary, #e9edef);
+}
+
+.other-bubble {
+  background: var(--whatsapp-surface, #ffffff);
+  color: var(--whatsapp-text-primary, #333);
+  border-bottom-left-radius: 4px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.message-text {
+  font-size: var(--whatsapp-typo-body-large, 1rem);
+  line-height: 1.5;
+  margin-bottom: 4px;
+}
+
+.message-footer {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  justify-content: flex-end;
+  margin-top: 4px;
+}
+
+.message-time {
+  font-size: var(--whatsapp-typo-label-small, 0.625rem);
+  opacity: 0.7;
+}
+
+.own-bubble .message-time {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.other-bubble .message-time {
+  color: #999;
+}
+
+.expire-countdown {
+  font-size: var(--whatsapp-typo-label-small, 0.625rem);
+  opacity: 0.9;
+  font-weight: 600;
+  animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 0.9;
+  }
+  50% {
+    opacity: 0.6;
+  }
+}
+
+.own-bubble .expire-countdown {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.other-bubble .expire-countdown {
+  color: #667eea;
+}

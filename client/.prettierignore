@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Build output
+build/
+dist/
+.next/
+
+# Lock files
+package-lock.json
+yarn.lock
+
+# Generated / cache
+coverage/
+.cache/

@@ -1,0 +1,160 @@
+.status-upload-panel {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 500px;
+}
+
+.status-upload-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+  border-bottom: 1px solid var(--whatsapp-divider, #e9edef);
+}
+
+.status-upload-header h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--whatsapp-text-primary, #111b21);
+  margin: 0;
+}
+
+.close-button {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: transparent;
+  border: none;
+  color: var(--whatsapp-text-secondary, #667781);
+  font-size: 20px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s ease;
+}
+
+.close-button:hover {
+  background: var(--whatsapp-app-bg, #f0f2f5);
+}
+
+.status-upload-options {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 20px;
+}
+
+.upload-option-button {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+  background: var(--whatsapp-surface, #ffffff);
+  border: 1px solid var(--whatsapp-border, #e9edef);
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.upload-option-button:hover {
+  background: var(--whatsapp-app-bg, #f5f6f6);
+  border-color: var(--whatsapp-primary, #25d366);
+}
+
+.upload-option-button svg {
+  font-size: 24px;
+  color: var(--whatsapp-primary, #25d366);
+}
+
+.upload-option-button span {
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--whatsapp-text-primary, #111b21);
+}
+
+.status-upload-preview {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 20px;
+}
+
+.preview-container {
+  width: 100%;
+  max-height: 400px;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.preview-media {
+  max-width: 100%;
+  max-height: 400px;
+  object-fit: contain;
+}
+
+.upload-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+}
+
+.cancel-button,
+.upload-button {
+  padding: 12px 24px;
+  border-radius: 24px;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: none;
+}
+
+.cancel-button {
+  background: var(--whatsapp-app-bg, #f0f2f5);
+  color: var(--whatsapp-text-primary, #111b21);
+}
+
+.cancel-button:hover:not(:disabled) {
+  background: var(--whatsapp-border, #e9edef);
+}
+
+.upload-button {
+  background: var(--whatsapp-primary, #25d366);
+  color: white;
+}
+
+.upload-button:hover:not(:disabled) {
+  background: var(--whatsapp-green-dark, #20ba5a);
+  transform: scale(1.02);
+}
+
+.upload-button:disabled,
+.cancel-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Dark theme */
+.dark-theme .status-upload-header {
+  border-bottom-color: var(--whatsapp-divider, #313d45);
+}
+
+.dark-theme .upload-option-button {
+  background: var(--whatsapp-surface, #202c33);
+  border-color: var(--whatsapp-border, #313d45);
+}
+
+.dark-theme .upload-option-button:hover {
+  background: var(--whatsapp-app-bg, #0b141a);
+}
+
+.dark-theme .cancel-button {
+  background: var(--whatsapp-app-bg, #0b141a);
+  color: var(--whatsapp-text-primary, #e9edef);
+}
